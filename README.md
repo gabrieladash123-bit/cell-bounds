@@ -6,6 +6,8 @@
 
 [Contract](contracts/cell_bounds.py) · [Tests](tests/direct) · [Submission](SUBMISSION.md)
 
+[StudioNet contract](https://explorer-studio.genlayer.com/address/0x1a1DfFA82c4EeE3d7D601e81DcCB71b79A825a09) · [Finalized proof](proofs/studionet.json) · [Hosted verification](https://github.com/gabrieladash123-bit/cell-bounds/actions/runs/49148371883)
+
 CellBounds audits a proposed publication of a public contingency table. The caller selects which cells to withhold and one cell to test. The contract establishes the smallest and largest integer counts compatible with the proposed release, including its row and column totals. An interval with equal endpoints shows the release determines the withheld count exactly.
 
 ```mermaid
@@ -45,6 +47,12 @@ The demo aggregates the public `HairEyeColor` table over sex. The proposed relea
 
 The independent replay enumerates all completions for this five-cell mask and compares the resulting intervals and classification checks with StudioNet.
 
+| Finalized StudioNet transaction | Agree votes |
+| --- | ---: |
+| [Deploy](https://explorer-studio.genlayer.com/tx/0x044f6345772ec1ab27f9f75def80183ddd9fb1657f4a322bd710268ce299108a) | 3/5 |
+| [Verify the 13–88 interval](https://explorer-studio.genlayer.com/tx/0xe8dc7a79b2d97b5c1d9f75a053600c82145d2257efa2d37fc5dc1d7050c0e96c) | 3/5 |
+| [Verify the uniquely determined count](https://explorer-studio.genlayer.com/tx/0x32d4dcc6773e4f8b2bee610553ed926dcf612c93cd02a5ef751e697527a7513a) | 4/5 |
+
 ## Reproduce
 
 ```sh
@@ -54,4 +62,7 @@ genvm-lint check contracts/cell_bounds.py
 python -m pytest tests/direct -q
 npm ci
 npm run preflight
+npm run verify
 ```
+
+`npm run verify` independently fetches the public table and checks the deployed source, three finalized receipts, two live audits and six classification queries. [GenVM lint and seven tests](https://github.com/gabrieladash123-bit/cell-bounds/actions/runs/49148146520)

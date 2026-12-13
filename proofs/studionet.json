@@ -1,0 +1,485 @@
+{
+  "network": "studionet",
+  "revision": "3519582f73b9b44436fdc1e1f4cff36acc887572",
+  "source_sha256": "0bf647fcfb22eaea2af5558708d8200c5b9dbdbd7deeccd85ffafdbcc655ef84",
+  "transactions": [
+    {
+      "label": "deploy",
+      "sender": "0xfbDcD2301FABFb8CD2a8F461D6aD2a504084AB86",
+      "test_fee_deposit_wei": "25000000000002588",
+      "evm_hash": "0x044f6345772ec1ab27f9f75def80183ddd9fb1657f4a322bd710268ce299108a",
+      "hash": "0x044f6345772ec1ab27f9f75def80183ddd9fb1657f4a322bd710268ce299108a",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5
+    },
+    {
+      "label": "interval",
+      "sender": "0x31bF691E85e65975Ebdb1dCdee15b3e687241987",
+      "test_fee_deposit_wei": "150000000000002588",
+      "evm_hash": "0xe8dc7a79b2d97b5c1d9f75a053600c82145d2257efa2d37fc5dc1d7050c0e96c",
+      "hash": "0xe8dc7a79b2d97b5c1d9f75a053600c82145d2257efa2d37fc5dc1d7050c0e96c",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5,
+      "record": {
+        "evidence": {
+          "column_totals": [
+            215,
+            220,
+            64,
+            93
+          ],
+          "columns": [
+            "Blue",
+            "Brown",
+            "Green",
+            "Hazel"
+          ],
+          "fields": [
+            "Hair",
+            "Eye",
+            "Freq"
+          ],
+          "hidden_mask": 307,
+          "row_totals": [
+            108,
+            127,
+            286,
+            71
+          ],
+          "rows": [
+            "Black",
+            "Blond",
+            "Brown",
+            "Red"
+          ],
+          "target": 0,
+          "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/cc03c29690889dbe83089f5206e2422db8c3f71f/csv/datasets/HairEyeColor.csv",
+          "visible": [
+            null,
+            null,
+            5,
+            15,
+            null,
+            null,
+            16,
+            10,
+            null,
+            119,
+            29,
+            54,
+            17,
+            26,
+            14,
+            14
+          ]
+        },
+        "lower": {
+          "cells": [
+            13,
+            75,
+            5,
+            15,
+            101,
+            0,
+            16,
+            10,
+            84,
+            119,
+            29,
+            54,
+            17,
+            26,
+            14,
+            14
+          ],
+          "value": 13
+        },
+        "upper": {
+          "cells": [
+            88,
+            0,
+            5,
+            15,
+            26,
+            75,
+            16,
+            10,
+            84,
+            119,
+            29,
+            54,
+            17,
+            26,
+            14,
+            14
+          ],
+          "value": 88
+        }
+      }
+    },
+    {
+      "label": "unique",
+      "sender": "0x46824d741ADE35fEDEdB39cd420160b16F0F4CF8",
+      "test_fee_deposit_wei": "150000000000002588",
+      "evm_hash": "0x32d4dcc6773e4f8b2bee610553ed926dcf612c93cd02a5ef751e697527a7513a",
+      "hash": "0x32d4dcc6773e4f8b2bee610553ed926dcf612c93cd02a5ef751e697527a7513a",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 4,
+      "votes": 5,
+      "record": {
+        "evidence": {
+          "column_totals": [
+            215,
+            220,
+            64,
+            93
+          ],
+          "columns": [
+            "Blue",
+            "Brown",
+            "Green",
+            "Hazel"
+          ],
+          "fields": [
+            "Hair",
+            "Eye",
+            "Freq"
+          ],
+          "hidden_mask": 307,
+          "row_totals": [
+            108,
+            127,
+            286,
+            71
+          ],
+          "rows": [
+            "Black",
+            "Blond",
+            "Brown",
+            "Red"
+          ],
+          "target": 8,
+          "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/cc03c29690889dbe83089f5206e2422db8c3f71f/csv/datasets/HairEyeColor.csv",
+          "visible": [
+            null,
+            null,
+            5,
+            15,
+            null,
+            null,
+            16,
+            10,
+            null,
+            119,
+            29,
+            54,
+            17,
+            26,
+            14,
+            14
+          ]
+        },
+        "lower": {
+          "cells": [
+            13,
+            75,
+            5,
+            15,
+            101,
+            0,
+            16,
+            10,
+            84,
+            119,
+            29,
+            54,
+            17,
+            26,
+            14,
+            14
+          ],
+          "value": 84
+        },
+        "upper": {
+          "cells": [
+            13,
+            75,
+            5,
+            15,
+            101,
+            0,
+            16,
+            10,
+            84,
+            119,
+            29,
+            54,
+            17,
+            26,
+            14,
+            14
+          ],
+          "value": 84
+        }
+      }
+    }
+  ],
+  "contract": "0x1a1DfFA82c4EeE3d7D601e81DcCB71b79A825a09",
+  "readback": {
+    "audits": [
+      {
+        "evidence": {
+          "column_totals": [
+            215,
+            220,
+            64,
+            93
+          ],
+          "columns": [
+            "Blue",
+            "Brown",
+            "Green",
+            "Hazel"
+          ],
+          "fields": [
+            "Hair",
+            "Eye",
+            "Freq"
+          ],
+          "hidden_mask": 307,
+          "row_totals": [
+            108,
+            127,
+            286,
+            71
+          ],
+          "rows": [
+            "Black",
+            "Blond",
+            "Brown",
+            "Red"
+          ],
+          "target": 0,
+          "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/cc03c29690889dbe83089f5206e2422db8c3f71f/csv/datasets/HairEyeColor.csv",
+          "visible": [
+            null,
+            null,
+            5,
+            15,
+            null,
+            null,
+            16,
+            10,
+            null,
+            119,
+            29,
+            54,
+            17,
+            26,
+            14,
+            14
+          ]
+        },
+        "lower": {
+          "cells": [
+            13,
+            75,
+            5,
+            15,
+            101,
+            0,
+            16,
+            10,
+            84,
+            119,
+            29,
+            54,
+            17,
+            26,
+            14,
+            14
+          ],
+          "value": 13
+        },
+        "upper": {
+          "cells": [
+            88,
+            0,
+            5,
+            15,
+            26,
+            75,
+            16,
+            10,
+            84,
+            119,
+            29,
+            54,
+            17,
+            26,
+            14,
+            14
+          ],
+          "value": 88
+        }
+      },
+      {
+        "evidence": {
+          "column_totals": [
+            215,
+            220,
+            64,
+            93
+          ],
+          "columns": [
+            "Blue",
+            "Brown",
+            "Green",
+            "Hazel"
+          ],
+          "fields": [
+            "Hair",
+            "Eye",
+            "Freq"
+          ],
+          "hidden_mask": 307,
+          "row_totals": [
+            108,
+            127,
+            286,
+            71
+          ],
+          "rows": [
+            "Black",
+            "Blond",
+            "Brown",
+            "Red"
+          ],
+          "target": 8,
+          "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/cc03c29690889dbe83089f5206e2422db8c3f71f/csv/datasets/HairEyeColor.csv",
+          "visible": [
+            null,
+            null,
+            5,
+            15,
+            null,
+            null,
+            16,
+            10,
+            null,
+            119,
+            29,
+            54,
+            17,
+            26,
+            14,
+            14
+          ]
+        },
+        "lower": {
+          "cells": [
+            13,
+            75,
+            5,
+            15,
+            101,
+            0,
+            16,
+            10,
+            84,
+            119,
+            29,
+            54,
+            17,
+            26,
+            14,
+            14
+          ],
+          "value": 84
+        },
+        "upper": {
+          "cells": [
+            13,
+            75,
+            5,
+            15,
+            101,
+            0,
+            16,
+            10,
+            84,
+            119,
+            29,
+            54,
+            17,
+            26,
+            14,
+            14
+          ],
+          "value": 84
+        }
+      }
+    ],
+    "checks": [
+      {
+        "hidden_mask": 307,
+        "target": 0,
+        "value": 12,
+        "result": {
+          "possible": false,
+          "uniquely_determined": false
+        }
+      },
+      {
+        "hidden_mask": 307,
+        "target": 0,
+        "value": 13,
+        "result": {
+          "possible": true,
+          "uniquely_determined": false
+        }
+      },
+      {
+        "hidden_mask": 307,
+        "target": 0,
+        "value": 88,
+        "result": {
+          "possible": true,
+          "uniquely_determined": false
+        }
+      },
+      {
+        "hidden_mask": 307,
+        "target": 0,
+        "value": 89,
+        "result": {
+          "possible": false,
+          "uniquely_determined": false
+        }
+      },
+      {
+        "hidden_mask": 307,
+        "target": 8,
+        "value": 84,
+        "result": {
+          "possible": true,
+          "uniquely_determined": true
+        }
+      },
+      {
+        "hidden_mask": 307,
+        "target": 8,
+        "value": 85,
+        "result": {
+          "possible": false,
+          "uniquely_determined": true
+        }
+      }
+    ]
+  }
+}
